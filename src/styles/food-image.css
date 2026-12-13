@@ -1,0 +1,17 @@
+@reference "../index.css";
+
+.food-image-fallback {
+  @apply flex flex-col items-center justify-center bg-[#EFE6D8] text-[#5C4638] p-6 text-center;
+}
+
+.food-image-fallback__icon {
+  @apply w-8 h-8 text-[#B5492B] mb-2;
+}
+
+.food-image-fallback__label {
+  @apply font-serif text-base font-semibold text-[#2B1D14];
+}
+
+.food-image-fallback__brand {
+  @apply text-xs text-[#5C4638] mt-1;
+}

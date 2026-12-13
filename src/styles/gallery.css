@@ -1,0 +1,126 @@
+@reference "../index.css";
+
+.gallery {
+  @apply bg-[#FBF8F3] border-t border-[#E5DBCC];
+}
+
+.gallery__header {
+  @apply flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10;
+}
+
+.gallery__heading {
+  @apply max-w-2xl;
+}
+
+.gallery__lead {
+  @apply mt-3;
+}
+
+.gallery__grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6;
+}
+
+.gallery-item {
+  @apply relative text-left rounded-xl overflow-hidden border border-[#E5DBCC] bg-[#F3ECE1] cursor-pointer aspect-[4/3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5492B];
+}
+
+.gallery-item--featured {
+  @apply sm:col-span-2 aspect-[16/10] sm:aspect-[16/9];
+}
+
+.gallery-item__image {
+  @apply w-full h-full object-cover transition-transform duration-300 ease-out;
+}
+
+.gallery-item:hover .gallery-item__image {
+  @apply scale-[1.03];
+}
+
+.gallery-item__overlay {
+  @apply absolute inset-0 bg-gradient-to-t from-[#2B1D14]/80 via-[#2B1D14]/15 to-transparent opacity-80 transition-opacity duration-200;
+}
+
+.gallery-item:hover .gallery-item__overlay {
+  @apply opacity-95;
+}
+
+.gallery-item__zoom {
+  @apply absolute top-3 right-3 w-9 h-9 rounded-full bg-[#FBF8F3]/90 text-[#2B1D14] flex items-center justify-center opacity-0 transition-opacity duration-200;
+}
+
+.gallery-item:hover .gallery-item__zoom {
+  @apply opacity-100;
+}
+
+.gallery-item__zoom-icon {
+  @apply w-4 h-4;
+}
+
+.gallery-item__caption {
+  @apply absolute inset-x-0 bottom-0 p-4 sm:p-5;
+}
+
+.gallery-item__category {
+  @apply block text-[11px] font-medium text-[#F3ECE1]/90 mb-1;
+}
+
+.gallery-item__title {
+  @apply font-serif text-lg font-semibold text-[#FBF8F3] leading-snug;
+}
+
+/* Lightbox */
+.lightbox {
+  @apply fixed inset-0 z-50 bg-[#2B1D14]/90 backdrop-blur-xs flex items-center justify-center p-4 sm:p-6;
+}
+
+.lightbox__dialog {
+  @apply relative w-full max-w-4xl bg-[#FBF8F3] rounded-xl overflow-hidden border border-[#E5DBCC] shadow-2xl;
+}
+
+.lightbox__close {
+  @apply absolute top-3 right-3 z-10 w-11 h-11 rounded-full bg-[#2B1D14]/80 hover:bg-[#2B1D14] text-[#FBF8F3] flex items-center justify-center transition-colors cursor-pointer;
+}
+
+.lightbox__viewport {
+  @apply relative bg-[#2B1D14] aspect-[16/10] sm:aspect-[16/9] max-h-[68vh] w-full flex items-center justify-center;
+}
+
+.lightbox__image {
+  @apply w-full h-full object-contain;
+}
+
+.lightbox__nav {
+  @apply absolute top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#FBF8F3]/90 hover:bg-[#FBF8F3] text-[#2B1D14] flex items-center justify-center shadow-md transition-colors cursor-pointer;
+}
+
+.lightbox__nav--prev {
+  @apply left-3;
+}
+
+.lightbox__nav--next {
+  @apply right-3;
+}
+
+.lightbox__icon {
+  @apply w-5 h-5;
+}
+
+.lightbox__info {
+  @apply p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3;
+}
+
+.lightbox__category {
+  @apply text-xs font-medium text-[#B5492B] mb-1;
+}
+
+.lightbox__title {
+  @apply font-serif text-xl font-bold text-[#2B1D14];
+}
+
+.lightbox__caption {
+  @apply text-sm text-[#5C4638] mt-1;
+}
+
+.lightbox__counter {
+  @apply text-xs text-[#5C4638] tabular-nums shrink-0;
+}

@@ -1,0 +1,57 @@
+@reference "../index.css";
+
+.testimonials {
+  @apply bg-[#F3ECE1] border-t border-[#E5DBCC];
+}
+
+.testimonials__header {
+  @apply flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12;
+}
+
+.testimonials__heading {
+  @apply max-w-2xl;
+}
+
+.testimonials__note {
+  @apply text-xs text-[#5C4638] max-w-xs;
+}
+
+.testimonials__grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8;
+}
+
+.testimonial-card {
+  @apply flex flex-col justify-between bg-[#FBF8F3] border border-[#E5DBCC] rounded-xl p-6 sm:p-7;
+}
+
+.testimonial-card__top {
+  @apply flex items-center justify-between gap-4 mb-5;
+}
+
+.testimonial-card__stars {
+  @apply flex items-center gap-1;
+}
+
+.testimonial-card__star {
+  @apply w-4 h-4 fill-[#B5492B] text-[#B5492B];
+}
+
+.testimonial-card__quote-icon {
+  @apply w-5 h-5 text-[#E5DBCC];
+}
+
+.testimonial-card__comment {
+  @apply text-sm sm:text-base text-[#2B1D14] leading-relaxed mb-6;
+}
+
+.testimonial-card__author {
+  @apply pt-4 border-t border-[#E5DBCC];
+}
+
+.testimonial-card__name {
+  @apply font-serif text-base font-bold text-[#2B1D14];
+}
+
+.testimonial-card__context {
+  @apply text-xs text-[#5C4638] mt-0.5;
+}

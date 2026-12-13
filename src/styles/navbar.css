@@ -1,0 +1,84 @@
+@reference "../index.css";
+
+.navbar {
+  @apply sticky top-0 z-40 transition-colors duration-200 border-b;
+}
+
+.navbar--top {
+  @apply bg-[#FBF8F3] border-[#E5DBCC]/60;
+}
+
+.navbar--scrolled {
+  @apply bg-[#FBF8F3]/95 backdrop-blur-sm border-[#E5DBCC];
+}
+
+.navbar__inner {
+  @apply h-16 flex items-center justify-between gap-6 lg:gap-8;
+}
+
+.navbar__brand {
+  @apply font-serif text-base sm:text-lg font-bold tracking-tight text-[#2B1D14] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B5492B];
+}
+
+/* Navigasi desktop */
+.navbar__links {
+  @apply hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[#5C4638];
+}
+
+.navbar__link {
+  @apply relative py-1 whitespace-nowrap shrink-0 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B5492B];
+}
+
+.navbar__link:not(.navbar__link--active) {
+  @apply hover:text-[#2B1D14];
+}
+
+.navbar__link--active {
+  @apply text-[#B5492B] font-semibold;
+}
+
+.navbar__underline {
+  @apply absolute left-0 right-0 -bottom-0.5 h-[1.5px] bg-[#B5492B] transition-transform duration-200 origin-left scale-x-0;
+}
+
+.navbar__underline--active {
+  @apply scale-x-100;
+}
+
+/* Aksi kanan */
+.navbar__actions {
+  @apply flex items-center gap-3 shrink-0;
+}
+
+.navbar__cta {
+  @apply hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs sm:text-sm font-semibold text-[#FBF8F3] bg-[#B5492B] hover:bg-[#96381F] rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5492B];
+}
+
+.navbar__toggle {
+  @apply lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-md text-[#2B1D14] hover:bg-[#F3ECE1] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5492B];
+}
+
+.navbar__toggle-icon {
+  @apply w-5 h-5;
+}
+
+/* Drawer mobile */
+.navbar__drawer {
+  @apply lg:hidden border-t border-[#E5DBCC] bg-[#FBF8F3] px-4 py-4 space-y-1;
+}
+
+.navbar__drawer-link {
+  @apply flex items-center min-h-[44px] px-3 rounded-md text-sm font-medium transition-colors text-[#2B1D14] hover:bg-[#F3ECE1]/70;
+}
+
+.navbar__drawer-link--active {
+  @apply bg-[#F3ECE1] text-[#B5492B] font-semibold hover:bg-[#F3ECE1];
+}
+
+.navbar__drawer-footer {
+  @apply pt-3 mt-2 border-t border-[#E5DBCC];
+}
+
+.navbar__drawer-cta {
+  @apply flex items-center justify-center w-full min-h-[44px] px-4 py-2.5 text-sm font-semibold text-[#FBF8F3] bg-[#B5492B] hover:bg-[#96381F] rounded-md transition-colors;
+}

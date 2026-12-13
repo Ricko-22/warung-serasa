@@ -1,0 +1,9 @@
+@reference "../index.css";
+
+.app {
+  @apply min-h-screen flex flex-col bg-[#FBF8F3] text-[#2B1D14];
+}
+
+.app__main {
+  @apply flex-1;
+}

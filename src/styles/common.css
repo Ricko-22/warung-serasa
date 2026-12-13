@@ -1,0 +1,50 @@
+@reference "../index.css";
+
+/* ==========================================================
+   Style bersama yang dipakai lintas komponen
+   ========================================================== */
+
+.page-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.section {
+  @apply py-16 sm:py-24;
+}
+
+.section-eyebrow {
+  @apply text-xs sm:text-sm font-medium text-[#B5492B] mb-2;
+}
+
+.section-title {
+  @apply font-serif text-3xl sm:text-4xl font-bold text-[#2B1D14] leading-tight;
+}
+
+.section-lead {
+  @apply text-base text-[#5C4638] leading-relaxed;
+}
+
+.img-frame {
+  @apply rounded-xl overflow-hidden border border-[#E5DBCC] bg-[#F3ECE1];
+}
+
+.img-cover {
+  @apply w-full h-full object-cover;
+}
+
+/* Tombol */
+.btn {
+  @apply inline-flex items-center justify-center font-semibold rounded-md transition-colors whitespace-nowrap;
+}
+
+.btn-primary {
+  @apply bg-[#B5492B] hover:bg-[#96381F] text-[#FBF8F3];
+}
+
+.btn-outline {
+  @apply font-medium text-[#2B1D14] border border-[#E5DBCC] hover:bg-[#F3ECE1] cursor-pointer;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5492B];
+}

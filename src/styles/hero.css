@@ -1,0 +1,85 @@
+@reference "../index.css";
+
+.hero {
+  @apply relative bg-[#FBF8F3] border-b border-[#E5DBCC] overflow-hidden;
+}
+
+.hero__inner {
+  @apply py-12 sm:py-16 lg:py-20;
+}
+
+.hero__grid {
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch;
+}
+
+.hero__content {
+  @apply lg:col-span-6 flex flex-col justify-center;
+}
+
+.hero__eyebrow {
+  @apply text-xs sm:text-sm font-medium tracking-wide text-[#B5492B] mb-4;
+}
+
+.hero__title {
+  @apply font-serif text-[clamp(2.25rem,4vw,3.6rem)] font-bold leading-[1.12] tracking-tight text-[#2B1D14] mb-6;
+}
+
+.hero__lead {
+  @apply text-base sm:text-lg leading-relaxed text-[#5C4638] max-w-xl mb-8;
+}
+
+.hero__actions {
+  @apply flex flex-wrap items-center gap-4 mb-10;
+}
+
+.hero__btn {
+  @apply inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-3 text-sm font-semibold rounded-md transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2;
+}
+
+.hero__btn--primary {
+  @apply text-[#FBF8F3] bg-[#B5492B] hover:bg-[#96381F] focus-visible:outline-[#B5492B];
+}
+
+.hero__btn--outline {
+  @apply text-[#2B1D14] border border-[#2B1D14]/25 hover:border-[#2B1D14] hover:bg-[#F3ECE1] focus-visible:outline-[#2B1D14];
+}
+
+.hero__btn-icon {
+  @apply w-4 h-4;
+}
+
+.hero__btn-icon--accent {
+  @apply text-[#B5492B];
+}
+
+.hero__facts {
+  @apply pt-6 border-t border-[#E5DBCC] grid grid-cols-2 sm:grid-cols-3 gap-6 text-sm;
+}
+
+.hero__fact--wide {
+  @apply col-span-2 sm:col-span-1;
+}
+
+.hero__fact-label {
+  @apply text-xs text-[#5C4638];
+}
+
+.hero__fact-value {
+  @apply font-semibold text-[#2B1D14] mt-0.5;
+}
+
+.hero__showcase {
+  @apply lg:col-span-6 flex;
+}
+
+.hero__photo {
+  @apply relative w-full aspect-[16/10] lg:aspect-auto lg:min-h-[480px];
+}
+
+.hero__photo-overlay {
+  @apply absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#2B1D14]/65 via-[#2B1D14]/20 to-transparent pointer-events-none;
+}
+
+.hero__photo-caption {
+  @apply absolute bottom-4 left-5 right-5 text-xs sm:text-sm font-medium text-[#FBF8F3];
+}

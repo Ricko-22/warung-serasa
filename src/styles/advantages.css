@@ -1,0 +1,57 @@
+@reference "../index.css";
+
+.advantages {
+  @apply bg-[#F3ECE1] border-t border-[#E5DBCC];
+}
+
+.advantages__grid {
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start;
+}
+
+.advantages__intro {
+  @apply lg:col-span-5 lg:sticky lg:top-24;
+}
+
+.advantages__title {
+  @apply mb-4;
+}
+
+.advantages__lead {
+  @apply mb-8;
+}
+
+.advantages__photo {
+  @apply bg-[#FBF8F3] aspect-[4/3];
+}
+
+.advantages__list {
+  @apply lg:col-span-7 divide-y divide-[#DFD3C1] border-y border-[#DFD3C1];
+}
+
+.advantages__item {
+  @apply py-6 sm:py-7 flex items-start gap-4 sm:gap-6;
+}
+
+.advantages__number {
+  @apply font-serif text-lg sm:text-xl font-semibold text-[#B5492B] tabular-nums pt-0.5 shrink-0;
+}
+
+.advantages__body {
+  @apply flex-1 min-w-0;
+}
+
+.advantages__heading {
+  @apply flex items-center gap-2.5 mb-2;
+}
+
+.advantages__icon {
+  @apply w-5 h-5 text-[#B5492B] shrink-0;
+}
+
+.advantages__item-title {
+  @apply font-serif text-xl font-bold text-[#2B1D14];
+}
+
+.advantages__item-text {
+  @apply text-sm sm:text-base text-[#5C4638] leading-relaxed;
+}

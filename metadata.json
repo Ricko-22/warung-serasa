@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Makan Serasa",
+  "description": "Sajian kuliner Nusantara modern yang hangat, otentik, dan menggugah selera. Jelajahi menu pilihan dan pesan langsung melalui WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

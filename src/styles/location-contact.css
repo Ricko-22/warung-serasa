@@ -1,0 +1,295 @@
+
+@reference "../index.css";
+
+.location-contact {
+  @apply bg-[#FBF8F3] border-t border-[#E5DBCC];
+}
+
+/* ---------- Lokasi & jam operasional ---------- */
+.location__intro {
+  @apply max-w-2xl mb-12;
+}
+
+.location__lead {
+  @apply mt-3;
+}
+
+.location__grid {
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch;
+}
+
+.location-card {
+  @apply lg:col-span-5 bg-white border border-[#E5DBCC] rounded-xl p-6 sm:p-8 flex flex-col justify-between gap-8;
+}
+
+.location-card__details {
+  @apply space-y-6;
+}
+
+.location-card__label {
+  @apply flex items-center gap-2 text-xs font-semibold text-[#B5492B] mb-2;
+}
+
+.location-card__label--hours {
+  @apply mb-3;
+}
+
+.location-card__icon {
+  @apply w-4 h-4;
+}
+
+.location-card__address {
+  @apply font-serif text-xl font-bold text-[#2B1D14] leading-snug;
+}
+
+.location-card__address-detail {
+  @apply text-sm text-[#5C4638] mt-1;
+}
+
+.location-card__hours {
+  @apply pt-6 border-t border-[#E5DBCC];
+}
+
+.hours-list {
+  @apply divide-y divide-[#E5DBCC];
+}
+
+.hours-list__row {
+  @apply py-2.5 flex items-baseline justify-between gap-4 text-sm;
+}
+
+.hours-list__days {
+  @apply font-semibold text-[#2B1D14];
+}
+
+.hours-list__note {
+  @apply text-xs text-[#5C4638] mt-0.5;
+}
+
+.hours-list__time {
+  @apply font-medium text-[#2B1D14] tabular-nums whitespace-nowrap shrink-0;
+}
+
+.location-card__actions {
+  @apply flex flex-wrap items-center gap-3 pt-2;
+}
+
+.location-btn {
+  @apply inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 text-sm font-semibold rounded-md transition-colors whitespace-nowrap;
+}
+
+.location-btn--primary {
+  @apply text-[#FBF8F3] bg-[#B5492B] hover:bg-[#96381F] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5492B];
+}
+
+.location-btn--outline {
+  @apply px-4 font-medium text-[#2B1D14] border border-[#E5DBCC] hover:bg-[#F3ECE1] cursor-pointer;
+}
+
+.location-btn__icon {
+  @apply w-4 h-4;
+}
+
+.location-btn__icon--accent {
+  @apply text-[#B5492B];
+}
+
+.location-btn__icon--muted {
+  @apply text-[#5C4638];
+}
+
+/* ---------- Peta Google Maps ---------- */
+.map-frame {
+  @apply lg:col-span-7 bg-[#F3ECE1] border border-[#E5DBCC] rounded-xl overflow-hidden flex flex-col;
+  min-height: 370px;
+  width: 100%;
+}
+
+.map-frame__body {
+  position: relative;
+  width: 100%;
+  height: 370px;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.map-frame__iframe {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border: 0;
+}
+
+.map-frame__footer {
+  @apply px-5 py-3.5 bg-white border-t border-[#E5DBCC] flex flex-wrap items-center justify-between gap-3;
+}
+
+.map-frame__note {
+  @apply text-xs text-[#5C4638];
+}
+
+.map-frame__link {
+  @apply inline-flex items-center gap-1.5 text-xs font-semibold text-[#B5492B] hover:text-[#96381F] whitespace-nowrap;
+}
+
+.map-frame__link-icon {
+  @apply w-3.5 h-3.5;
+}
+
+/* ---------- Kontak & pemesanan ---------- */
+.contact {
+  @apply bg-[#F3ECE1] border-t border-[#E5DBCC];
+}
+
+.contact__grid {
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start;
+}
+
+.contact__info {
+  @apply lg:col-span-5;
+}
+
+.contact__title {
+  @apply mb-4;
+}
+
+.contact__lead {
+  @apply mb-8;
+}
+
+.contact__channels {
+  @apply divide-y divide-[#DFD3C1] border-y border-[#DFD3C1] mb-8;
+}
+
+.contact__channel {
+  @apply py-4 flex items-start gap-3.5;
+}
+
+.contact__channel-icon {
+  @apply w-5 h-5 text-[#B5492B] mt-0.5 shrink-0;
+}
+
+.contact__channel-label {
+  @apply text-xs text-[#5C4638];
+}
+
+.contact__channel-value {
+  @apply font-semibold text-[#2B1D14] mt-0.5;
+}
+
+.contact__channel-link {
+  @apply inline-flex items-center gap-1 font-semibold text-[#2B1D14] hover:text-[#B5492B] transition-colors mt-0.5;
+}
+
+.contact__channel-link-icon {
+  @apply w-3.5 h-3.5;
+}
+
+.contact__whatsapp {
+  @apply inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-3 text-sm font-semibold text-[#FBF8F3] bg-[#B5492B] hover:bg-[#96381F] rounded-md transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5492B];
+}
+
+.contact__whatsapp-icon {
+  @apply w-4 h-4;
+}
+
+/* ---------- Formulir ---------- */
+.contact-form-card {
+  @apply lg:col-span-7 bg-[#FBF8F3] border border-[#E5DBCC] rounded-xl p-6 sm:p-8;
+}
+
+.contact-form-card__title {
+  @apply font-serif text-2xl font-bold text-[#2B1D14] mb-2;
+}
+
+.contact-form-card__lead {
+  @apply text-sm text-[#5C4638] mb-6;
+}
+
+.contact-form {
+  @apply space-y-5;
+}
+
+.form-label {
+  @apply block text-sm font-semibold text-[#2B1D14] mb-1.5;
+}
+
+.form-input {
+  @apply w-full px-3.5 py-2.5 text-sm bg-white border border-[#E5DBCC] rounded-md text-[#2B1D14] placeholder:text-[#5C4638]/55 focus:outline-none focus:ring-2 focus:border-[#B5492B] focus:ring-[#B5492B]/15 transition-colors;
+}
+
+.form-input--single {
+  @apply min-h-[44px];
+}
+
+.form-input--textarea {
+  @apply resize-y;
+}
+
+.form-input--error {
+  @apply border-[#96381F] focus:border-[#96381F] focus:ring-[#96381F]/15;
+}
+
+.form-error {
+  @apply text-xs font-medium text-[#96381F] mt-1.5;
+}
+
+.form-submit {
+  @apply inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-3 text-sm font-semibold text-[#FBF8F3] bg-[#2B1D14] hover:bg-[#3F2B1E] rounded-md transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2B1D14];
+}
+
+.form-submit__icon {
+  @apply w-4 h-4;
+}
+
+/* ---------- Status berhasil ---------- */
+.form-success {
+  @apply bg-white border border-[#E5DBCC] rounded-lg p-6 space-y-4;
+}
+
+.form-success__header {
+  @apply flex items-center gap-2.5 text-[#2B1D14];
+}
+
+.form-success__badge {
+  @apply w-8 h-8 rounded-full bg-[#B5492B]/12 text-[#B5492B] flex items-center justify-center shrink-0;
+}
+
+.form-success__badge-icon {
+  @apply w-4 h-4;
+}
+
+.form-success__title {
+  @apply font-serif text-lg font-bold;
+}
+
+.form-success__text {
+  @apply text-sm text-[#5C4638] leading-relaxed;
+}
+
+.form-success__actions {
+  @apply flex flex-wrap items-center gap-3 pt-2;
+}
+
+/* ---------- Responsive Mobile ---------- */
+@media (max-width: 640px) {
+  .map-frame {
+    min-height: 330px;
+  }
+
+  .map-frame__body {
+    height: 300px;
+    min-height: 300px;
+  }
+
+  .map-frame__iframe {
+    min-height: 300px;
+  }
+
+  .map-frame__footer {
+    @apply flex-col items-start gap-3;
+  }
+}

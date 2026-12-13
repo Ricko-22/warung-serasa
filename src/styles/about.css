@@ -1,0 +1,46 @@
+@reference "../index.css";
+
+.about {
+  @apply bg-[#FBF8F3];
+}
+
+.about__grid {
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center;
+}
+
+.about__photo-col,
+.about__story-col {
+  @apply lg:col-span-6;
+}
+
+.about__photo {
+  @apply aspect-[4/3];
+}
+
+.about__caption {
+  @apply text-xs text-[#5C4638] mt-3;
+}
+
+.about__eyebrow {
+  @apply mb-3;
+}
+
+.about__title {
+  @apply mb-6;
+}
+
+.about__text {
+  @apply space-y-4 text-[#5C4638] text-base leading-relaxed mb-8;
+}
+
+.about__values {
+  @apply border-t border-[#E5DBCC] pt-6 grid grid-cols-1 sm:grid-cols-3 gap-6;
+}
+
+.about__value-title {
+  @apply font-serif text-lg font-semibold text-[#2B1D14];
+}
+
+.about__value-text {
+  @apply text-sm text-[#5C4638] mt-1 leading-relaxed;
+}
