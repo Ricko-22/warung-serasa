@@ -1,4 +1,4 @@
-﻿export type MenuCategory = 'Semua' | 'Sayuran' | 'Nasi' | 'Lauk' | 'Ikan' | 'Mie' | 'Minuman';
+export type MenuCategory = 'Semua' | 'Sayuran' | 'Nasi' | 'Lauk' | 'Ikan' | 'Mie' | 'Minuman';
 
 export interface MenuItem {
   id: string;
@@ -103,13 +103,13 @@ export const MENU_ITEMS: MenuItem[] = [
   { id: 'sayur-genjer', name: 'Sayur Genjer', category: 'Sayuran', price: 7000, formattedPrice: 'Rp 7.000', description: 'Olahan sayur genjer dengan bumbu tumis rumahan.', image: '/images/Sayur Genjer.jpg' },
   { id: 'sayur-tauge', name: 'Sayur Tauge', category: 'Sayuran', price: 3000, formattedPrice: 'Rp 3.000', description: 'Tauge segar yang dimasak sebagai lauk sayuran.', image: '/images/Sayur Tauge.jpg' },
   { id: 'nasi-putih', name: 'Nasi Putih', category: 'Nasi', price: 6000, formattedPrice: 'Rp 6.000', description: 'Nasi putih hangat sebagai pelengkap hidangan.', image: '/images/Nasi Putih.jpg' },
-  { id: 'nasi-sayur', name: 'Nasi + Sayur', category: 'Nasi', price: 4000, formattedPrice: 'Rp 4.000', description: 'Paket nasi dengan pilihan sayur prasmanan.', image: '/images/Nasi + Sayur.jpg' },
+  { id: 'nasi-sayur', name: 'Nasi + Sayur', category: 'Nasi', price: 4000, formattedPrice: 'Rp 4.000', description: 'Paket nasi dengan pilihan sayur prasmanan.', image: '/images/nasi-sayur.jpg' },
   { id: 'telor', name: 'Telor', category: 'Lauk', price: 4000, formattedPrice: 'Rp 4.000', description: 'Telur sebagai tambahan lauk untuk menemani nasi.', image: '/images/Telor.jpg' },
   { id: 'gorengan', name: 'Gorengan', category: 'Lauk', price: 1000, formattedPrice: 'Rp 1.000', description: 'Gorengan hangat untuk camilan atau pelengkap makan.', image: '/images/Gorengan.jpg' },
-  { id: 'ayam-goreng-ori-biasa', name: 'Ayam Goreng Ori + Biasa', category: 'Lauk', price: 8000, formattedPrice: 'Rp 8.000', description: 'Ayam goreng original dengan bumbu gurih untuk lauk nasi.', image: '/images/Ayam Goreng Ori + Biasa.jpg' },
+  { id: 'ayam-goreng-ori-biasa', name: 'Ayam Goreng Ori + Biasa', category: 'Lauk', price: 8000, formattedPrice: 'Rp 8.000', description: 'Ayam goreng original dengan bumbu gurih untuk lauk nasi.', image: '/images/ayam-goreng-ori.jpg' },
   { id: 'ayam-goreng-kampung', name: 'Ayam Goreng Kampung', category: 'Lauk', price: 16000, formattedPrice: 'Rp 16.000', description: 'Ayam kampung yang digoreng dengan bumbu gurih.', image: '/images/Ayam Goreng Kampung.jpg' },
   { id: 'bebek', name: 'Bebek', category: 'Lauk', price: 24000, formattedPrice: 'Rp 24.000', description: 'Olahan daging bebek berbumbu sebagai lauk utama.', image: '/images/Bebek.jpg' },
-  { id: 'ayam-crispy-ori', name: 'Ayam Crispy Ori', category: 'Lauk', price: 0, formattedPrice: 'Harga tidak terbaca', description: 'Ayam goreng berbalut tepung renyah dengan rasa original. Harga pada foto tertutup stiker.', image: '/images/Ayam Crispy Ori + Biasa.jpg' },
+  { id: 'ayam-crispy-ori', name: 'Ayam Crispy Ori', category: 'Lauk', price: 0, formattedPrice: 'Harga tidak terbaca', description: 'Ayam goreng berbalut tepung renyah dengan rasa original. Harga pada foto tertutup stiker.', image: '/images/ayam-crispy-ori.jpg' },
   { id: 'ayam-crispy-geprek', name: 'Ayam Crispy Geprek', category: 'Lauk', price: 9000, formattedPrice: 'Rp 9.000', description: 'Ayam crispy yang digeprek dan disajikan dengan sambal.', image: '/images/Ayam Crispy Geprek.jpg' },
   { id: 'kepala', name: 'Kepala', category: 'Lauk', price: 3000, formattedPrice: 'Rp 3.000', description: 'Pilihan lauk bagian kepala, dimasak dengan bumbu gurih.', image: '/images/Kepala.jpg' },
   { id: 'ati', name: 'Ati', category: 'Lauk', price: 4000, formattedPrice: 'Rp 4.000', description: 'Ati berbumbu sebagai lauk tambahan.', image: '/images/Ati.jpg' },
