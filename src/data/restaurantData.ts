@@ -55,8 +55,8 @@ export const RESTAURANT_INFO = {
   email: 'halo@rumahmakanserasa.id',
   instagramHandle: '@rumahmakanserasa',
   instagramUrl: 'https://instagram.com',
-  addressLine1: 'Perum GTSI, Jl. gatramasraya',
-  addressLine2: 'Purwokerto, Jawa Tengah, Perum GTSI, Jl. gatramasraya',
+  addressLine1: 'Perum GTSI, Jl. Gatramasraya',
+  addressLine2: 'Purwokerto, Jawa Tengah',
   googleMapsUrl:
     'https://maps.app.goo.gl/hR7fkS5jpnaWz9GG7',
   googleMapsDirectionsUrl:
@@ -109,7 +109,7 @@ export const MENU_ITEMS: MenuItem[] = [
   { id: 'ayam-goreng-ori-biasa', name: 'Ayam Goreng Ori + Biasa', category: 'Lauk', price: 8000, formattedPrice: 'Rp 8.000', description: 'Ayam goreng original dengan bumbu gurih untuk lauk nasi.', image: '/images/ayam-goreng-ori.jpg' },
   { id: 'ayam-goreng-kampung', name: 'Ayam Goreng Kampung', category: 'Lauk', price: 16000, formattedPrice: 'Rp 16.000', description: 'Ayam kampung yang digoreng dengan bumbu gurih.', image: '/images/Ayam Goreng Kampung.jpg' },
   { id: 'bebek', name: 'Bebek', category: 'Lauk', price: 24000, formattedPrice: 'Rp 24.000', description: 'Olahan daging bebek berbumbu sebagai lauk utama.', image: '/images/Bebek.jpg' },
-  { id: 'ayam-crispy-ori', name: 'Ayam Crispy Ori', category: 'Lauk', price: 0, formattedPrice: 'Harga tidak terbaca', description: 'Ayam goreng berbalut tepung renyah dengan rasa original. Harga pada foto tertutup stiker.', image: '/images/ayam-crispy-ori.jpg' },
+  { id: 'ayam-crispy-ori', name: 'Ayam Crispy Ori', category: 'Lauk', price: 0, formattedPrice: 'Tanyakan harga', description: 'Ayam goreng berbalut tepung renyah dengan rasa original.', image: '/images/ayam-crispy-ori.jpg' },
   { id: 'ayam-crispy-geprek', name: 'Ayam Crispy Geprek', category: 'Lauk', price: 9000, formattedPrice: 'Rp 9.000', description: 'Ayam crispy yang digeprek dan disajikan dengan sambal.', image: '/images/Ayam Crispy Geprek.jpg' },
   { id: 'kepala', name: 'Kepala', category: 'Lauk', price: 3000, formattedPrice: 'Rp 3.000', description: 'Pilihan lauk bagian kepala, dimasak dengan bumbu gurih.', image: '/images/Kepala.jpg' },
   { id: 'ati', name: 'Ati', category: 'Lauk', price: 4000, formattedPrice: 'Rp 4.000', description: 'Ati berbumbu sebagai lauk tambahan.', image: '/images/Ati.jpg' },
