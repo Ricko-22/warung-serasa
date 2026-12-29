@@ -129,7 +129,7 @@ export const MENU_ITEMS: MenuItem[] = [
   { id: 'usus-geprek', name: 'Usus Geprek', category: 'Lauk', price: 7000, formattedPrice: 'Rp 7.000', description: 'Olahan usus dengan sambal geprek.', image: '/images/Usus Geprek.jpg' },
   { id: 'teh-tawar', name: 'Teh Tawar', category: 'Minuman', price: 1000, formattedPrice: 'Rp 1.000', description: 'Teh hangat atau dingin tanpa tambahan gula.', image: '/images/Teh Tawar.jpg' },
   { id: 'es-teh-panas', name: 'Es Teh / Panas', category: 'Minuman', price: 3000, formattedPrice: 'Rp 3.000', description: 'Teh manis yang dapat disajikan dingin atau panas.', image: '/images/Es Teh.jpg' },
-  { id: 'lemon-tea', name: 'Lemon Tea', category: 'Minuman', price: 5000, formattedPrice: 'Rp 5.000', description: 'Minuman teh dengan rasa lemon yang segar.', image: '/images/Lemon Tea.jpg' },
+  { id: 'lemon-tea', name: 'Lemon Tea', category: 'Minuman', price: 5000, formattedPrice: 'Rp 5.000', description: 'Minuman teh dengan rasa lemon yang segar.', image: '/images/Lemon tea.jpg' },
   { id: 'kopi-hitam', name: 'Kopi Hitam / Es', category: 'Minuman', price: 5000, formattedPrice: 'Rp 5.000', description: 'Kopi hitam yang tersedia dalam pilihan panas atau es.', image: '/images/Kopi Hitam  Es.jpg' },
   { id: 'susu', name: 'Susu Panas / Es', category: 'Minuman', price: 5000, formattedPrice: 'Rp 5.000', description: 'Susu yang dapat dinikmati hangat atau dingin.', image: '/images/Susu Panas  Es.jpg' },
   { id: 'jeruk', name: 'Jeruk Panas / Es', category: 'Minuman', price: 5000, formattedPrice: 'Rp 5.000', description: 'Minuman jeruk segar, tersedia panas atau dingin.', image: '/images/Jeruk Panas  Es.jpg' },
@@ -203,14 +203,14 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Ayam Bakar Serasa',
     category: 'Hidangan',
     caption: 'Karbonisasi arang yang harum berpadu dengan bumbu kecap manis rempah khas dapur kami.',
-    image: '/images/menu_ayam_bakar_1795278642232.jpg',
+    image: '/images/Ayam Goreng Kampung.jpg',
   },
   {
     id: 'gal-ikan-bakar',
     title: 'Ikan Bakar Bumbu Kecap',
     category: 'Hidangan',
     caption: 'Ikan bakar utuh dengan irisan bawang merah segar, cabai rawit, dan perasan jeruk nipis.',
-    image: '/images/menu_ikan_bakar_1795278687997.jpg',
+    image: '/images/Ikan Nila.jpg',
     featured: true,
   },
   {
@@ -225,7 +225,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Es Teh Manis Melati',
     category: 'Minuman',
     caption: 'Kesegaran aroma teh melati asli sebagai pelengkap santapan gurih dan pedas.',
-    image: '/images/menu_es_teh_manis_1795278643367.jpg',
+    image: '/images/Es Teh.jpg',
   },
 ];
 
@@ -259,4 +259,5 @@ export const TESTIMONIALS: TestimonialItem[] = [
       'Harga bersahabat dengan kualitas bahan yang terasa segar. Es Teh Manisnya wangi melati dan pelayanannya selalu ramah sejak pertama datang.',
   },
 ];
+
 
