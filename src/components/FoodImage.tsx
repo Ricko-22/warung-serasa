@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { Utensils } from 'lucide-react';
 import '../styles/food-image.css';
 
@@ -19,6 +19,10 @@ export function FoodImage({
 }: FoodImageProps) {
   const [hasError, setHasError] = useState(false);
 
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
+
   if (hasError || !src) {
     return (
       <div
@@ -30,7 +34,9 @@ export function FoodImage({
         <span className="food-image-fallback__label">
           {fallbackLabel || alt}
         </span>
-        <span className="food-image-fallback__brand">Rumah Makan Serasa</span>
+        <span className="food-image-fallback__brand">
+          Rumah Makan Serasa
+        </span>
       </div>
     );
   }
@@ -40,8 +46,14 @@ export function FoodImage({
       src={src}
       alt={alt}
       loading={loading}
-      referrerPolicy="no-referrer"
-      onError={() => setHasError(true)}
+      onError={(event) => {
+        console.error('Gagal memuat gambar:', {
+          src,
+          actualSrc: event.currentTarget.currentSrc,
+          alt,
+        });
+        setHasError(true);
+      }}
       className={className}
     />
   );
